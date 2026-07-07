@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile | Jan Francis C. Signar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="profile-card hero-card">
+        <div class="hero-top">
+          <div class="avatar-wrap">
+            <img id="profileImage" src="uploads/profile%20photo.jpg" alt="Jan Francis C. Signar" />
+          </div>
+          <div class="hero-summary">
+            <p class="eyebrow">Student Profile</p>
+            <h1 id="name"></h1>
+            <p id="courseYear" class="course"></p>
+            <p id="motto" class="motto"></p>
+            <div class="quick-stats">
+              <div>
+                <span class="stat-label">Age</span>
+                <strong id="age"></strong>
+              </div>
+              <div>
+                <span class="stat-label">Location</span>
+                <strong id="address"></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="profile-grid">
+        <article class="panel panel-wide">
+          <div class="section-heading">
+            <p class="eyebrow">Overview</p>
+            <h2>Short Biography</h2>
+          </div>
+          <p id="biography"></p>
+        </article>
+
+        <article class="panel highlight-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Focus</p>
+            <h2>Career Goals</h2>
+          </div>
+          <p id="careerGoals"></p>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <p class="eyebrow">Academic Path</p>
+            <h2>Education</h2>
+          </div>
+          <ul id="educationList" class="info-list"></ul>
+        </article>
+
+        <article class="panel panel-wide">
+          <div class="section-heading">
+            <p class="eyebrow">Abilities</p>
+            <h2>Skills</h2>
+          </div>
+          <div id="skillsContainer" class="skills-layout"></div>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <p class="eyebrow">Featured Work</p>
+            <h2>Featured Project</h2>
+          </div>
+          <div id="featuredProject"></div>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <p class="eyebrow">Recognition</p>
+            <h2>Achievements</h2>
+          </div>
+          <ul id="achievementList" class="info-list"></ul>
+        </article>
+
+        <article class="panel">
+          <div class="section-heading">
+            <p class="eyebrow">Gallery</p>
+            <h2>Highlights</h2>
+          </div>
+          <ul id="galleryList" class="info-list"></ul>
+        </article>
+
+        <article class="panel panel-wide contact-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Reach Me</p>
+            <h2>Contact Details</h2>
+          </div>
+          <div id="contactList" class="contact-list"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
